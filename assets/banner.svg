@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a0e3f"/>
+      <stop offset="1" stop-color="#4c1d6e"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <polygon points="1000,20 940,230 1120,230" fill="url(#beam)"/>
+  <circle cx="1000" cy="22" r="10" fill="#fbbf24"/>
+  <rect x="900" y="228" width="220" height="10" rx="5" fill="#1f0b30"/>
+  <g fill="#e9d5ff">
+    <circle cx="960" cy="205" r="9"/><circle cx="1000" cy="200" r="9"/><circle cx="1040" cy="205" r="9"/>
+  </g>
+  <text x="80" y="108" font-family="Georgia, serif" font-size="54" font-weight="bold" fill="#faf5ff">במה <tspan fill="#fbbf24" font-size="34">· Bama</tspan></text>
+  <text x="82" y="148" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="20" fill="#d8b4fe">מרקטפלייס וובינרים — גילוי, הרשמה וביקורות במקום אחד</text>
+  <text x="82" y="200" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#a78bca">Django + DRF · React · 3 roles · webinars.navonsimon.com</text>
+  <rect x="80" y="162" width="46" height="3" fill="#fbbf24"/>
+</svg>

@@ -1,0 +1,39 @@
+name: webinars
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8017:3000"
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    env_file: .env
+    environment:
+      POSTGRES_HOST: db
+      DJANGO_MEDIA_ROOT: /data/media
+    volumes:
+      - media:/data/media
+    ports:
+      - "127.0.0.1:8018:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  db:
+    image: postgres:16
+    env_file: .env
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  db-data:
+  media:
