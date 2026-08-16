@@ -4,6 +4,8 @@
 
 **Live:** [webinars.navonsimon.com](https://webinars.navonsimon.com) · Hebrew-first RTL · demo with fictional seed data
 
+**Project story:** [How I built BAMA](https://simonhost.navonsimon.com/blog/building-bama-webinar-marketplace) · **More work:** [16 production projects](https://simonhost.navonsimon.com/work)
+
 One place to discover, register for, and review webinars from multiple organizers — a real multi-sided marketplace with three roles (participant, approval-gated organizer, administrator), moderated content lifecycles, and an auditable admin workflow.
 
 ## Highlights
